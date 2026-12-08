@@ -306,6 +306,52 @@ blockquote{
 blockquote p{margin:0 0 12px}
 blockquote footer{font-weight:600;color:var(--navy)}
 
+/* FAQ */
+.faq-list{display:grid;gap:16px;margin-top:8px}
+.faq-item{background:#fff;border:1px solid #eee;padding:20px 22px}
+.faq-item h3{margin:0 0 8px;font-size:20px}
+.faq-item p{margin:0}
+
+/* SKED reviews feed (container styling copied from the live Noya homepage) */
+/* SKED Reviews - Noya Chiropractic */
+
+/* Desktop / Tablet */
+sked-review-list {
+  height: 480px;
+  width: 100%;
+  max-width: 820px;
+  margin: 0 auto;
+  overflow-y: auto;
+  border: 1px solid #e5e5e5;
+  border-radius: 12px;
+  padding: 28px 40px;
+  background: #ffffff;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.06);
+}
+
+/* Mobile */
+@media (max-width: 767px) {
+  sked-review-list {
+    height: 420px;          /* Slightly shorter on mobile */
+    max-width: 100%;
+    padding: 20px 16px;     /* More breathing room on sides */
+    border-radius: 10px;
+    margin: 0 10px;         /* Small side margin so it doesn’t touch edges */
+  }
+}
+
+sked-review-list::part(review-name) {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #1a1a1a;
+}
+
+sked-review-list::part(review-text) {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: #444;
+}
+
 /* Footer */
 .site-footer{background:var(--navy);color:#fff;padding:60px 20px 0}
 .site-footer a{color:#fff}
